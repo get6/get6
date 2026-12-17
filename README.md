@@ -36,7 +36,6 @@
 <h3 align="center">🔗 Connect</h3>
 <p align="center">
   <a href="https://get6.github.io"><img src="https://img.shields.io/badge/Blog-get6.github.io-87CEFA?style=flat&logo=githubpages&logoColor=white"/></a>
-  <a href="./assets/pdfs/portfolio.pdf"><img src="https://img.shields.io/badge/Portfolio-PDF-FF5733?style=flat"/></a>
 </p>
 
 <h3 align="center">📊 GitHub Stats</h3>
